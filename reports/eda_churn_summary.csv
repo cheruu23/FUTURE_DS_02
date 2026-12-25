@@ -1,0 +1,18 @@
+Segment,Churn,Factor
+Month-to-month,42.70967741935484,Contract Type
+One year,11.269517990495586,Contract Type
+Two year,2.831858407079646,Contract Type
+Electronic check,45.28541226215645,Payment Method
+Mailed check,19.106699751861044,Payment Method
+Bank transfer (automatic),16.709844559585495,Payment Method
+Credit card (automatic),15.243101182654403,Payment Method
+0-12 Months,47.438243366880144,Customer Tenure
+13-24 Months,28.7109375,Customer Tenure
+25-48 Months,20.388958594730237,Customer Tenure
+49-72 Months,9.513175524787853,Customer Tenure
+Fiber optic,41.89276485788114,Internet Service
+DSL,18.95910780669145,Internet Service
+No,7.404980340760157,Internet Service
+No,41.63547365390153,Technical Support
+Yes,15.166340508806261,Technical Support
+No internet service,7.404980340760157,Technical Support
